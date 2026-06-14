@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { publicUrl } from '../../utils/publicUrl'
 
 interface LogoProps {
   className?: string
@@ -18,7 +19,7 @@ export default function Logo({
   const content =
     variant === 'full' ? (
       <img
-        src="/logo.png"
+        src={publicUrl('logo.png')}
         alt="ZeroTraceSec"
         className={`shrink-0 object-contain ${className}`}
         style={{ height, width: 'auto' }}
@@ -31,7 +32,7 @@ export default function Logo({
           aria-hidden
         >
           <img
-            src="/logo.png"
+            src={publicUrl('logo.png')}
             alt=""
             className="absolute top-0 left-1/2 max-w-none -translate-x-1/2"
             style={{ width: height * 1.28, height: 'auto' }}
